@@ -4,5 +4,5 @@ Welcome to the Pictionary wiki!
 * TBD
 # FOR DEVELOPMENT
 * [[Refactoring]]
-* [[Uploading]]
-* [[Sorting Image]]
+* [[Packaging]]
+* [[Uploading Image]]
