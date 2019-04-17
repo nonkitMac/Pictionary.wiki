@@ -8,3 +8,18 @@ This means that subroutines Math_CartesianToPolar, Shapes_CalcRotatePos, Shapes_
 
 ## Add New Line Between Subroutines
 Add a new line between subroutines.
+
+## Use Caption Maker
+[maker/CaptionMaker.sb](https://github.com/nonkitMac/Pictionary/blob/master/maker/CaptionMaker.sb) will create such as following code.
+```
+Sub Shapes_Init_Caption
+  ' Shapes | Initialize shapes data
+  ' return shX, shY - current position of shapes
+  ' return shape - array of shapes
+  shX = 426 ' x offset
+  shY = 358 ' y offset
+  shape = ""
+  shape[1] = "func=text;x=0;y=0;text=Ellipse;fn=Trebuchet MS;fs=50;fb=True;pw=0;bc=Black;"
+EndSub
+```
+Use this code to show the caption.
