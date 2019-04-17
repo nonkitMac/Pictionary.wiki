@@ -5,4 +5,4 @@ Welcome to the Pictionary wiki!
 # FOR DEVELOPMENT
 * [[Refactoring]]
 * [[Packaging]]
-* [[Uploading Image]]
+* [[Uploading Images]]
