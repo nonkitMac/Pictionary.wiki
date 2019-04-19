@@ -2,6 +2,19 @@ This page illustrates what kind of refactoring will be done for this project.
 ## Update Version
 Update version information.
 
+## Use Init() Subroutine
+Use `Init()` subroutine such as following code.
+```
+Sub Init
+  gw = 598
+  gh = 428
+  GraphicsWindow.Width = gw
+  GraphicsWindow.Height = gh
+  GraphicsWindow.BackgroundColor = "LightGray"
+  angle = 0
+EndSub
+```
+
 ## Use Array.GetItemCount()
 Use `Array.GetItemCount(shape)` instead of hard coded number.
 
