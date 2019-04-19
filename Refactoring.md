@@ -11,7 +11,6 @@ Sub Init
   GraphicsWindow.Width = gw
   GraphicsWindow.Height = gh
   GraphicsWindow.BackgroundColor = "LightGray"
-  angle = 0
 EndSub
 ```
 
