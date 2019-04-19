@@ -5,6 +5,9 @@ Update version information.
 ## Use Array.GetItemCount()
 Use `Array.GetItemCount(shape)` instead of hard coded number.
 
+## Replace Shape_ to Group_ Subroutines
+Replace `Shape_Add()` to `Group_Add()`. 
+
 ## Use Caption Maker
 [maker/CaptionMaker.sb](https://github.com/nonkitMac/Pictionary/blob/master/maker/CaptionMaker.sb) will create such as following code.
 ```
