@@ -1,0 +1,1 @@
+Copyright © 2019 Nonki Takahashi.  The MIT License.
